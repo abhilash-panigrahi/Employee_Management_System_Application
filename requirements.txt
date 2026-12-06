@@ -1,0 +1,8 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+PyJWT>=2.8
+streamlit>=1.40
+requests>=2.31
+pandas>=2.2
+# Optional (Linux): run a newer SQLite than the one bundled with Python
+# pysqlite3-binary
