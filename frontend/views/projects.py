@@ -127,7 +127,7 @@ def _tab_staff(api, act, table):
         with st.form(f"assign_{pid}"):
             who = st.selectbox("Employee", list(options))
             role = st.text_input("Role on this project",
-                                 placeholder=(detail["required_roles"] or ["Developer"])[0])
+                                 value=(detail["required_roles"] or ["Developer"])[0])
             alloc = st.slider("Allocation %", 1, 100, 50)
             if st.form_submit_button("Assign"):
                 st.session_state.pop("candidates", None)
